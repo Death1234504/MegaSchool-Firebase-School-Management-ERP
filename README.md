@@ -9,6 +9,7 @@ Try all features instantly without creating an account (click **Guest Demo** on 
 
 👉 **[Launch Live Demo](https://vercel.app)**
 
+https://megaschool-v6.vercel.app
 ---
 
 ### 🛒 Get the Full Source Code
